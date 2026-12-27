@@ -1,0 +1,201 @@
+﻿@font-face{font-family:Wedding;src:url(fonts/cormorant-garamond-latin-500-normal.woff2);font-display:swap}
+@font-face{font-family:Wedding;src:url(fonts/cormorant-garamond-latin-500-italic.woff2);font-style:italic;font-display:swap}
+@font-face{font-family:Body;src:url(fonts/manrope-latin-500-normal.woff2);font-display:swap}
+*{box-sizing:border-box}
+:root{--wine:#29141b;--gold:#efc58e;--paper:#fff8ef;--accent:#924935;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:#452831;text-align:center;font:16px/1.75 Body,Arial,sans-serif}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{border:0;padding:0;background:none;font:inherit}
+[hidden]{display:none!important}
+header,.dark{background:var(--wine);color:var(--paper);--accent:var(--gold)}
+header{position:relative;isolation:isolate;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.scene,header:after,.frame{position:absolute;pointer-events:none}
+.scene{right:0;top:0;width:72%;height:100%;object-fit:cover;object-position:43% 35%;z-index:-2}
+header:after{content:"";inset:0;background:linear-gradient(90deg,#240e16 0%,#301019 27%,#301019f0 32%,#3010199c 43%,transparent 61%),linear-gradient(0deg,#250c18aa,transparent 42%,#39180b20);z-index:-1}
+.frame{inset:22px;border:1px solid #efc58e80}
+.frame i{position:absolute;width:clamp(88px,13vw,210px);aspect-ratio:1;background:url(img/sprig.svg) center/contain;top:4px;left:4px}
+.frame i:nth-child(even){left:auto;right:4px;scale:-1 1}
+.frame i:nth-child(n+3){top:auto;bottom:4px;transform:scaleY(-1)}
+.cover{width:46%;padding:60px 0}
+.label,.city{font-size:12px;letter-spacing:.29em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3,.brand,.date{font:500 1em/1 Wedding,Georgia,serif;margin:0}
+h1{font-size:clamp(84px,min(9.8vw,16svh),170px);line-height:.82;margin:.32em 0 .38em;letter-spacing:-.045em}
+h1 em{display:block;font-size:.48em;color:var(--gold);line-height:.8}
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;margin:2.6svh auto;color:var(--gold)}
+.ornament:before,.ornament:after{content:"";height:1px;background:linear-gradient(90deg,transparent,currentColor);width:80px}
+.ornament:after{transform:rotate(180deg)}
+.guest{font-size:13px;color:#eddacd;overflow-wrap:anywhere;padding:0 10%}
+.guest strong{display:block;font-size:17px;font-weight:500;color:white}
+.btn{display:inline-flex;gap:11px;align-items:center;justify-content:center;padding:15px 29px;border-radius:50px;margin-top:24px;font:14px Body,Arial,sans-serif;background:var(--wine);color:white;transition:transform .25s,background .25s}
+header .btn,.dark .btn{background:var(--gold);color:var(--wine)}
+.btn:hover{transform:translateY(-3px);background:#ffe0ad;color:var(--wine)}
+nav{position:sticky;top:0;z-index:3;background:var(--paper);display:flex;align-items:center;justify-content:center;gap:4vw;height:64px;border-bottom:1px solid #decfc2;font-size:14px}
+nav a{padding:10px 0}
+nav a:hover,nav [aria-current]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.brand{font-size:30px;font-style:italic}
+section,footer{padding:clamp(72px,8vw,130px) 6%}
+h2{font-size:clamp(48px,6vw,92px);margin:16px auto 30px;letter-spacing:-.04em}
+h3{font-size:clamp(32px,3vw,52px);font-style:italic;margin:15px 0}
+p{max-width:600px;margin:16px auto}
+.grid,.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:940px;margin:48px auto}
+article{padding:32px 20px;border:1px solid #b98c6566;border-radius:8px}
+.profiles article{border:0;padding:0}
+.profiles img{width:min(88%,290px);aspect-ratio:4/5;object-fit:cover;border-radius:180px 180px 6px 6px;outline:1px solid #b98c65;outline-offset:6px;margin-bottom:16px}
+#Story article{max-width:650px;margin:auto;border-width:1px 0 0;border-radius:0}
+#gallery{background:#f4e7da}
+.photos{grid-template-columns:1fr 1.5fr 1fr;gap:12px;max-width:1100px;margin-bottom:16px}
+.photos button{overflow:hidden;border-radius:6px}
+.photos img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.photos button:hover img{transform:scale(1.05)}
+video{width:min(100%,620px);aspect-ratio:16/9;background:#21171a}
+dialog{padding:0;border:0;background:none}
+dialog::backdrop{background:#180b10ed}
+dialog img{display:block;max-width:90vw;max-height:86svh}
+dialog button{color:var(--wine);height:44px;line-height:1;position:absolute;right:8px;top:8px;background:white;border-radius:50%;width:44px;font-size:24px}
+body:has(dialog[open]){overflow:hidden}
+form{max-width:510px;margin:36px auto 0;font-size:14px}
+label{display:block;text-align:left;margin-top:18px}
+input,select,textarea{display:block;width:100%;padding:12px;font:16px Body,Arial,sans-serif;background:var(--paper);border:0;border-radius:6px;margin-top:6px;color:var(--wine)}
+form .btn{width:100%}
+@media(max-width:760px){
+header{align-items:end;flex-direction:column;justify-content:end;padding-top:35svh}
+.scene{width:100%;height:60%;object-position:28% 36%}
+header:after{background:linear-gradient(transparent 21%,#29141b55 34%,var(--wine) 59%)}
+.frame{inset:11px}
+.cover{width:100%;padding:0 18px clamp(40px,7svh,86px)}
+h1{font-size:clamp(44px,14vw,84px);margin:.42em 0;white-space:nowrap}
+h1 em{display:inline;font-size:.67em}
+.label,.city{font-size:10px}
+.ornament{margin:14px auto}
+nav{gap:0;justify-content:space-evenly;font-size:clamp(10px,3vw,14px)}
+.brand{display:none}
+.grid{grid-template-columns:1fr;gap:32px}
+.photos{grid-template-columns:1fr 1fr}
+.photos button:nth-child(2){grid-column:1/-1;grid-row:1}
+}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:scale(1.04)}}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+.scene{animation:settle 2s ease-out}
+.cover>* , .seen,dialog[open]{animation:appear .68s cubic-bezier(.16,1,.3,1) backwards}
+.cover h1{animation-delay:.08s}
+.cover .details{animation-delay:.16s}
+.cover .guest,.cover .btn{animation-delay:.23s}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Detail undangan */
+.cover .btn{background:linear-gradient(115deg,#ecc08a,#ffe7bc 56%,#e6af74);box-shadow:0 0 0 3px #32141c,0 0 0 4px #dba872;letter-spacing:.035em}
+.cover .btn:hover{box-shadow:0 0 0 4px #32141c,0 0 0 5px #efc58e,0 8px 28px #ffcb8240}
+.ornament span{font-size:18px;line-height:1}
+.glow b{position:absolute;left:42%;top:21%;width:4px;height:4px;border-radius:100%;background:#fff3bc;box-shadow:0 0 6px 2px #ffb24e,0 0 19px 4px #ff74198a}
+.glow b:nth-child(2){left:54%;top:79%;animation-delay:-3s}
+.glow b:nth-child(3){left:89%;top:70%;animation-delay:-2s}
+.glow b:nth-child(4){left:37%;top:67%;animation-delay:-5s}
+.glow b:nth-child(5){left:48%;top:45%;animation-delay:-1s}
+.glow b:nth-child(6){left:93%;top:27%;animation-delay:-4s}
+@keyframes drift{0%,100%{opacity:0;transform:translateY(24px)}45%{opacity:.94}90%{transform:translate(14px,-38px);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.glow b{animation:drift 6s ease-in-out 3 both}
+article{transition:transform .4s}
+@media(hover:hover){.grid article:hover{transform:translateY(-6px)}}
+}
+.dark{background:radial-gradient(ellipse at 50% 20%,#51212c,#240e16 86%)}
+#home,#gifts{background:radial-gradient(ellipse,#fffdf8,#f7ecde)}
+.profiles{position:relative}
+.profiles:after{content:'&';position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);font:italic 100px Wedding;color:#b78b59}
+#info article,#gifts article{border-radius:100px 100px 8px 8px;padding:44px 24px 32px;outline:1px solid #bb8e5c55;outline-offset:5px}
+
+#Story{display:grid;grid-template-columns:45% 1fr;gap:7%;align-items:center;text-align:left;max-width:1540px;margin:auto}
+.story-art{background:url(img/rj.jpeg) 45% center/cover;aspect-ratio:4/5;border-radius:50% 50% 4px 4px;outline:1px solid #b38049;outline-offset:9px}
+.chapters{counter-reset:part}
+#Story article{position:relative;border:0;border-left:1px solid #c99a68;padding:0 0 22px 38px;margin:0 0 0 18px}
+#Story article:last-child{border-color:transparent;padding-bottom:0}
+#Story article:before{counter-increment:part;content:counter(part,upper-roman);position:absolute;left:-19px;top:0;width:37px;height:37px;background:var(--wine);color:var(--gold);border-radius:50%;text-align:center;font:20px/37px Wedding}
+#Story h3{margin:0}
+#Story p{margin:12px 0 0}
+video{object-fit:contain;border-radius:8px}
+dialog button:nth-of-type(n+2){top:45%;font-size:36px}
+dialog button:nth-of-type(2){left:8px}
+dialog output{display:block;color:white;padding:12px}
+.seal{margin:0 auto 26px;width:88px;border:1px solid;border-radius:50%;outline:1px solid;outline-offset:5px;font:italic 36px/88px Wedding;color:var(--gold)}
+@media(max-width:760px){
+.frame i{width:68px}
+.glow b:nth-child(n){top:30%}
+.glow b:nth-child(2){left:12%;top:19%}
+.glow b:nth-child(4){left:20%;top:42%}
+.glow b:nth-child(5){left:78%;top:38%}
+.profiles:after{display:none}
+#Story{display:block}
+.story-art{aspect-ratio:1.15;margin:0 auto 45px;width:90%}
+.chapters>.label,.chapters>h2{text-align:center}
+nav a{display:flex;align-items:center;min-height:44px}
+}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.details,.details span,.hours,footer a{display:flex;align-items:center;justify-content:center;gap:9px}
+.details{font-size:clamp(13px,1.13vw,18px);gap:18px}
+.details span+span{border-left:1px solid #efc58e77;padding-left:18px}
+.details .icon{color:var(--gold)}
+.cover .label{display:flex;align-items:center;justify-content:center;gap:14px}
+.cover .label:before,.cover .label:after{content:"";background:currentColor;width:5px;height:5px;transform:rotate(45deg)}
+.guest strong{font:24px Wedding;margin-top:5px}
+nav{gap:1.5vw;box-shadow:0 5px 16px #29141b09}
+nav a:not(.brand){display:flex;align-items:center;gap:8px;padding:8px 15px;border-radius:30px;text-decoration:none;position:relative}
+nav a[aria-current]{background:#f3e2d3;color:#742a32}
+nav .brand{margin-right:3vw}
+nav .icon{width:19px;height:19px}
+article>.icon{color:var(--accent);width:36px;height:36px;stroke-width:1.25}
+.hours{color:var(--gold);letter-spacing:.035em}
+.hours .icon{width:17px}
+#info h3>.icon,#gifts h3>.icon{display:block;width:28px;height:28px;margin:0 auto 15px;color:var(--accent)}
+#info .grid,#gifts .grid{gap:42px;margin:58px auto}
+#info article,#gifts article{border-radius:12px;background:#ffffff07}
+#info article p{font-size:14px;max-width:310px;color:#ead8d4}
+#gifts article{background:#fffaf3}
+#gifts article h3{font-size:clamp(29px,2.6vw,40px)}
+#gifts article div{font:30px Wedding;letter-spacing:.055em}
+.story-art{display:grid;align-items:end}
+.story-art span{font:italic clamp(60px,7vw,116px) Wedding;color:white;text-align:center;padding:12% 0 6%;background:linear-gradient(transparent,#29141be6)}
+form{max-width:630px;background:#fff8ef;color:var(--wine);border-radius:16px;padding:clamp(20px,4vw,46px);display:grid;grid-template-columns:1.5fr 1fr;gap:18px;text-align:center}
+form>*{grid-column:1/-1;margin:0}
+form label:nth-child(2),form label:nth-child(3){grid-column:auto}
+form label:nth-child(2):has(+[hidden]){grid-column:1/-1}
+form .btn{margin:0;background:var(--wine);color:white}
+form p{font-size:13px}
+input,select,textarea{background:white;border:1px solid #dcc8bc;outline-color:#914335}
+@media(prefers-reduced-motion:no-preference){
+.btn:active{transform:scale(.96)}
+.btn svg,nav .icon,nav a,article>.icon{transition:transform .32s,background-color .32s,color .32s}
+.btn:hover svg,nav a:hover .icon,nav [aria-current] .icon{transform:translateY(-2px) rotate(-7deg)}
+.grid article:hover>.icon{transform:scale(1.14)}
+.grid article:nth-child(2).seen,.photos button:nth-child(2).seen{animation-delay:.09s}
+.photos button:nth-child(3).seen{animation-delay:.18s}
+.cover .btn{animation-delay:.38s}
+.ornament:before,.ornament:after{animation:extend .85s .2s backwards}
+@keyframes extend{from{scale:0 1;opacity:0}}
+@keyframes draw{from{stroke-dashoffset:130}}
+.seen>.icon path{stroke-dasharray:130;animation:draw 1.5s ease-out}
+}
+@media(max-width:950px){
+nav{gap:0;justify-content:space-evenly}
+nav a:not(.brand){padding:8px}
+nav .brand{margin:0}
+}
+@media(max-width:760px){
+:root{scroll-padding-top:0}
+.details{gap:11px;font-size:12px}
+.details span{gap:6px}
+.details span+span{padding-left:11px}
+.details .icon{width:16px}
+.guest strong{font-size:21px}
+nav{position:fixed;top:auto;bottom:0;width:100%;height:auto;box-shadow:0 -4px 18px #29141b14;padding:6px 3px calc(6px + env(safe-area-inset-bottom));border:0}
+nav:not(.docked):not(:focus-within){transform:translateY(110%);visibility:hidden}
+nav a:not(.brand){flex-direction:column;gap:3px;flex:1;font-size:clamp(9px,2.6vw,12px);padding:8px 0 4px;border-radius:12px}
+nav .icon{width:21px;height:21px}
+footer{padding-bottom:150px}
+form{grid-template-columns:1fr}
+#info .grid,#gifts .grid{gap:28px;margin:40px auto}
+}
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){
+nav{transition:transform .38s cubic-bezier(.16,1,.3,1),visibility .38s}
+}

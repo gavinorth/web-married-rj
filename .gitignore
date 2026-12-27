@@ -1,0 +1,8 @@
+.vscode/
+.check/
+countdown/
+img/*.jpg
+img/download.jpeg
+.vercel/
+.env*
+node_modules/

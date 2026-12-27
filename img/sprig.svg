@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" fill="none" stroke="#efc58e" stroke-width=".95">
+<defs>
+<path id="leaf" d="M0 0Q-10 -12 4 -31Q12 -11 0 0ZM0 0L4 -31"/>
+<g id="vine">
+<path d="M12 12Q65 78 108 30Q143 -6 185 20M38 37Q65 23 82 28M84 48Q118 46 132 36M107 31Q117 13 102 11Q93 11 97 18Q102 21 102 16"/>
+<use href="#leaf" transform="translate(56 32) rotate(28) scale(.82)"/>
+<use href="#leaf" transform="translate(68 28) rotate(83) scale(.68)"/>
+<use href="#leaf" transform="translate(105 44) rotate(105) scale(.8)"/>
+<use href="#leaf" transform="translate(131 17) rotate(105)"/>
+<path fill="#efc58e" d="M22 23Q28 7 47 16Q40 25 22 23M112 44Q124 26 143 31Q133 43 112 44"/>
+<circle cx="189" cy="21" r="2"/><circle cx="88" cy="29" r="2"/>
+<path fill="#efc58e" d="M163 28q0 9 -6 10q6 1 6 10q0 -9 6 -10q-6 -1 -6 -10"/>
+</g></defs>
+<use href="#vine"/><use href="#vine" transform="matrix(0 1 1 0 0 0)"/>
+<path d="M4 4H76M4 4V76M15 65Q53 52 65 15M29 29Q55 19 77 77Q19 55 29 29Z"/>
+<path fill="#efc58e" d="M12 12L22 16L16 22ZM49 49L66 58L58 66Z"/>
+</svg>

@@ -1,0 +1,93 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#29141b">
+<title>Romeo &amp; Juliet · Undangan Pernikahan</title>
+<link rel="preload" href="fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header id="hero">
+  <img class="scene" src="img/rj.jpeg" alt="Ilustrasi Romeo dan Juliet di pesta dansa" fetchpriority="high">
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="glow" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+  <div class="cover">
+    <div class="label">Undangan Pernikahan</div>
+    <h1>Romeo <em>&amp;</em> <i>Juliet</i></h1>
+    <div class="details"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M3 10h18M8 3v4m8-4v4M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></svg><time data-date></time></span><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M9 10a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/></svg>Banjarmasin</span></div>
+    <div class="ornament"><span>✦</span></div>
+    <div class="guest">Kepada Yth.<br><strong id="guest">Bapak/Ibu/Saudara/i</strong></div>
+    <a class="btn" href="#home"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Buka Undangan</a>
+  </div>
+</header>
+<nav aria-label="Undangan">
+<a href="#hero" class="brand">R&amp;J</a>
+<a href="#home"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14a5 5 0 1 0 10 0 5 5 0 0 0-10 0M11 14a5 5 0 1 0 10 0 5 5 0 0 0-10 0M9 3l3 3 3-3"/></svg><span>Mempelai</span></a><a href="#info"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2M3 10h18M8 3v4m8-4v4M8 14h1m3 0h1m3 0h1M8 17h1m3 0h1"/></svg><span>Acara</span></a><a href="#Story"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>Cerita</span></a><a href="#gallery"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 17l6-6 5 5 3-3 4 4M14 8a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0"/></svg><span>Galeri</span></a><a href="#rsvp"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7M3 19l6-8m12 8-6-8"/></svg><span>RSVP</span></a><a href="#gifts"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11v10h16V11M2 7h20v4H2zM12 7v14M12 7C0 8 6-4 12 7 18-4 24 8 12 7"/></svg><span>Hadiah</span></a>
+</nav>
+<main>
+<section id="home">
+<div class="label">Kedua mempelai</div>
+<h2>Romeo &amp; Juliet</h2>
+<p>Dengan penuh syukur, kami mengundang Bapak, Ibu, dan Saudara sekalian untuk hadir dan memberikan doa restu di hari pernikahan kami.</p>
+<div class="grid profiles">
+<article><img loading="lazy" src="img/romeo.jpeg" alt="Romeo"><h3>Romeo</h3>Putra dari Bapak Montague<br>dan Ibu Lady Montague</article>
+<article><img loading="lazy" src="img/juliet.jpeg" alt="Juliet"><h3>Juliet</h3>Putri dari Bapak Lord Capulet<br>dan Ibu Lady Capulet</article>
+</div>
+</section>
+<section id="info" class="dark">
+<div class="label" id="day"></div><h2>Rangkaian Acara</h2>
+<div id="timer" hidden></div>
+<div class="grid">
+<article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 14a5 5 0 1 0 10 0 5 5 0 0 0-10 0M11 14a5 5 0 1 0 10 0 5 5 0 0 0-10 0M9 3l3 3 3-3"/></svg><h3>Akad Nikah</h3><div class="hours"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0M12 6v6l4 2"/></svg>08.00 – 10.00 WITA</div><p>Mohon hadir sebelum akad dimulai agar prosesi berlangsung khidmat.</p></article>
+<article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 8 0 12 7c4-7 15-3 9 5z"/></svg><h3>Resepsi</h3><div class="hours"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0M12 6v6l4 2"/></svg>11.30 WITA – selesai</div><p>Kami menantikan kehadiran Anda dalam busana formal atau batik.</p></article>
+</div>
+<h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M9 10a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/></svg>Gedung Haji Chandra</h3><p>Jl. Belitung Darat, Banjarmasin Barat<br>Kota Banjarmasin, Kalimantan Selatan</p>
+<a class="btn" href="https://maps.app.goo.gl/XU7CjzfFm6rZdWuk9" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M9 10a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/></svg>Buka Google Maps</a>
+</section>
+<section id="Story">
+<div class="story-art" aria-hidden="true"><span>R &amp; J</span></div><div class="chapters">
+<div class="label">Perjalanan cinta</div><h2>Cerita Kami</h2>
+<article><h3>Awal Pertemuan</h3><p>Di tengah ramainya pesta dansa keluarga Capulet, pandangan kami bertemu. Malam itu, di antara alunan musik dan cahaya lilin, kami saling mengenal untuk pertama kalinya.</p></article>
+<article><h3>Malam di Balkon</h3><p>Di bawah balkon rumah Juliet, kami akhirnya berani mengungkapkan perasaan yang selama ini kami simpan.</p></article>
+<article><h3>Hari Pernikahan</h3><p>Pada <span data-date></span>, di hadapan keluarga dan sahabat, kami mengikat janji untuk melangkah bersama.</p></article>
+</div></section>
+<section id="gallery">
+<div class="label">Kenangan</div><h2>Galeri Kami</h2>
+<div class="photos">
+<button><img loading="lazy" src="img/romeo.jpeg" alt="Romeo"></button>
+<button><img loading="lazy" src="img/rj.jpeg" alt="Romeo dan Juliet"></button>
+<button><img loading="lazy" src="img/juliet.jpeg" alt="Juliet"></button>
+</div>
+<video poster="img/rj.jpeg" controls playsinline preload="none" src="video/vid.mp4" aria-label="Video undangan"></video>
+</section>
+<section id="rsvp" class="dark">
+<div class="label">RSVP</div><h2>Konfirmasi Kehadiran</h2>
+<p id="deadline"></p>
+<form>
+<label>Nama lengkap<input required name="guest" maxlength="80" autocomplete="name" pattern=".*\S.*"></label>
+<label>Konfirmasi kehadiran<select name="attendance"><option>Hadir</option><option>Tidak hadir</option></select></label>
+<label>Jumlah tamu<input type="number" name="qty" required min="1" max="10" value="1"></label>
+<label>Ucapan dan doa<textarea name="wish" rows="3" maxlength="600"></textarea></label>
+<button class="btn"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 11l7-5M8 13l7 5"/></svg>Bagikan Konfirmasi</button>
+<p>Pilih kontak mempelai untuk mengirim, atau salin pesan dan kirim sendiri.</p>
+<textarea id="message" readonly hidden aria-label="Pesan konfirmasi" rows="5"></textarea>
+<button type="button" hidden id="copy" class="btn">Salin Pesan</button>
+</form>
+</section>
+<section id="gifts">
+<div class="label">Tanda kasih</div><h2>Hadiah Pernikahan</h2>
+<p>Kehadiran dan doa restu Anda adalah hadiah terindah bagi kami. Bagi yang ingin berbagi tanda kasih, berikut pilihannya.</p>
+<div class="grid">
+<article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6H2M5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"/></svg><h3>BCA</h3><div>1234 5678 90</div>a.n. Romeo Montague<br><button class="btn" data-copy="1234567890"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8h12v13H8zM5 16H3V3h12v2"/></svg><span>Salin Nomor</span></button></article>
+<article><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h12v20H6zM10 18h4"/></svg><h3>GoPay / OVO / DANA</h3><div>0812 3456 7890</div>a.n. Romeo Montague<br><button class="btn" data-copy="081234567890"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8h12v13H8zM5 16H3V3h12v2"/></svg><span>Salin Nomor</span></button></article>
+</div>
+<h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M9 10a3 3 0 1 0 6 0 3 3 0 0 0-6 0"/></svg>Alamat Pengiriman</h3><p>Jl. Verona No. 10, RT 05/RW 02<br>Banjarmasin Barat, Kota Banjarmasin<br>Kalimantan Selatan 70114</p>
+<p>Mohon hubungi kami sebelum mengirim kado.</p>
+</section>
+</main>
+<footer class="dark"><div class="seal">R&amp;J</div><div class="label">Terima kasih</div><h2>Romeo &amp; Juliet</h2><a href="#hero"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg>Kembali ke atas</a></footer>
+<dialog aria-label="Pratinjau foto"><img alt=""><button aria-label="Tutup">×</button><button aria-label="Sebelumnya">‹</button><button aria-label="Berikutnya">›</button><output aria-live="polite"></output></dialog>
+</body></html>
